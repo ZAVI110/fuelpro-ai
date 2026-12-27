@@ -1,0 +1,9 @@
+path: fuelpro_yolo_dataset
+train: images/train
+val: images/val
+
+nc: 3
+names:
+  0: car
+  1: person
+  2: fuel_unit_zone

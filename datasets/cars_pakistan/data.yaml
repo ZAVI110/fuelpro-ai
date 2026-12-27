@@ -1,0 +1,43 @@
+names:
+- Changan Alsvin
+- Changan Karvaan
+- Cherry Tiggo 4 PRO
+- Diahatsu Cuore
+- Honda BRV
+- Honda City
+- Honda Civic
+- Honda Vezel
+- Hyundai Elantra
+- Hyundai Sonata
+- Hyundai Tucson
+- Kia Picanto
+- Kia Stonic
+- Nissan Sunny
+- Suzuki Alto
+- Suzuki Cultus
+- Suzuki Every
+- Suzuki FX
+- Suzuki Mehran
+- Suzuki Swift
+- Suzuki Wagon R
+- Toyota Altis
+- Toyota Aqua
+- Toyota Camry
+- Toyota Corolla Hybrid
+- Toyota Hilux
+- Toyota Passo
+- Toyota Prado
+- Toyota Prius
+- Toyota Vitz
+- Toyota Yaris
+- United Bravo
+nc: 32
+roboflow:
+  license: CC BY 4.0
+  project: cars-dataset-pakistan-wm13p
+  url: https://app.roboflow.com/zaviyal-hotmail-com/cars-dataset-pakistan-wm13p/1
+  version: 1
+  workspace: zaviyal-hotmail-com
+test: ../test/images
+train: ../train/images
+val: ../valid/images

@@ -1,0 +1,19 @@
+names:
+- auto
+- bus
+- car
+- lcv
+- motorcycle
+- multiaxle
+- tractor
+- truck
+nc: 8
+roboflow:
+  license: CC BY 4.0
+  project: highway-classification-p8i1y
+  url: https://app.roboflow.com/zaviyal-hotmail-com/highway-classification-p8i1y/1
+  version: 1
+  workspace: zaviyal-hotmail-com
+test: ../test/images
+train: ../train/images
+val: ../valid/images
