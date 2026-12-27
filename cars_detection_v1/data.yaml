@@ -1,0 +1,18 @@
+names:
+- Cars-CITY-
+- Cars-LIAYANA-
+- Cars-Suzuki-Aulto-new-
+- Cars-Suzuki-Aulto-old-
+- Cars-Suzuki-Cultus-old-
+- Cars-Suzuki-Mehran-
+- Cars-VEZEL-
+nc: 7
+roboflow:
+  license: CC BY 4.0
+  project: cars-detection-lf3xg-tchru
+  url: https://app.roboflow.com/zaviyal-hotmail-com/cars-detection-lf3xg-tchru/1
+  version: 1
+  workspace: zaviyal-hotmail-com
+test: ../test/images
+train: ../train/images
+val: ../valid/images

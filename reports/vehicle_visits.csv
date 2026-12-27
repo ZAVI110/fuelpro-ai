@@ -1,0 +1,4 @@
+id,track_id,customer_name,car_model,vehicle_type,car_number,plate,pump,fuel_est,confidence,model_confidence_max,frames_seen,first_seen_sec,last_seen_sec,time,last_seen,visits,total_litres,status
+1,8,Customer #1,Car,Car,,UNREAD,Pump 01,—,85.0%,0.85,414,0.2,231.2,09:53 AM,09:56 AM,414,—,Counted
+7,261,Customer #7,Toyota Corolla XLI,Toyota Corolla XLI,,UNREAD,Pump 03,—,100.0%,1.0,664,82.6,179.4,09:54 AM,09:56 AM,664,—,Counted
+13,322,Customer #13,Car,Car,,UNREAD,Pump 01,—,90.2%,0.902,254,179.2,232.2,09:56 AM,09:58 AM,254,—,Counted

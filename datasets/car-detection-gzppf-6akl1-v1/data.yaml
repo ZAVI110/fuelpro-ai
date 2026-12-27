@@ -1,0 +1,29 @@
+names:
+- Daewoo Express bus
+- Honda City
+- Honda Civic
+- Suzuki APV
+- Suzuki Alto
+- Suzuki Cultus
+- Suzuki Mehran
+- Suzuki Swift
+- Suzuki WagonR
+- Suzuki baleno
+- Suzuki bolan
+- Toyota Corolla
+- Toyota Corolla Gli
+- Toyota Corolla XLI
+- Toyota Hilux
+- Toyota Vitz
+- Toyota Wish
+- Willys Jeep
+nc: 18
+roboflow:
+  license: CC BY 4.0
+  project: car-detection-gzppf-6akl1
+  url: https://app.roboflow.com/zaviyal-hotmail-com/car-detection-gzppf-6akl1/1
+  version: 1
+  workspace: zaviyal-hotmail-com
+test: ../test/images
+train: ../train/images
+val: ../valid/images
